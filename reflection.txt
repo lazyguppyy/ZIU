@@ -1,0 +1,18 @@
+My project 'Zines of Indiana University', or ZIU, is a simple library catalogue that consolidates all of the zines of previous and current students to one place. The idea with this program is to create a library application with real-world use, especially for zine courses at universities.
+
+Prior to taking this course, I had taken LIS-S604 Zines in Library Spaces taught by Professor Dawn Stahura. I knew that due to the busy-ness of the semester that I had to reach out to her first to get current and past zines of IU students. Once I was able to get a couple samples, I knew that I could then start on my project.
+
+Simply put, my idea was to create a library catalogue application specifically for zines. I wanted to add a multitude of features such as adding a zine, deleting a zine, displaying alternative formats of zines, etc. but I believe what I currently have is a good foundation to build up on.
+
+I had a lot of fun with this project.
+
+To start, I used the earlier modules .py script as a guide to how I wanted to implement this project. I began with writing dictionaries for each respective zine. For information, I chose to include Title, Author, Year, Genre, About, and the PDF link. I used the 'About' section to provide a summarization of the zine. Afterwards, I consolidated each zine into a list.
+
+My next steps were to provide functions that would clean the metadata. For this, I wrote a function that would clean the titles of each zine.
+
+I then moved on to providing a function that would categorize the zines by their years. I wanted this to match how literary magazines categorize their collection, by having two separate parts - archives and the current years.
+
+After providing clean-up functions for metadata, I moved wrote an empty list and then a loop that would display the metadata for each zine. The program prints each zine to the terminal. Additionally, the end of this loop describes a list of the zines available and their authors while also providing a simple text file that provides a list of these zines. The purpose of the text file is so that users can open it using Notepad.
+
+The newer parts of my learning included addind input as well as opening PDFs of these zines. I wanted my program to have a feature to open a PDF in correlation to the zine that users wanted to view. To do this, I looked up resource from GeeksforGeeks as well as used ChatGPT to help me with creating a script that would allow me to do this while also troubleshooting errors that I came across. This portion of the project is one that I had the most fun with as it was something new that I was learning and I wanted to understand how to implement features that I wanted to within the program and be successful with. It took a bit of time and research, however, I was able to successfully add the PDF files to my program, and more importantly, got them to open up!
+
